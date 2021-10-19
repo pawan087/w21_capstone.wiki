@@ -32,31 +32,31 @@
 
 ***
 
-## Orders
+## Shopping Cart
 
-### Create an Order 
+### Create a Shopping Cart 
 
-  * As an registered and authorized user, I want to be able to create an order via my shopping cart.
-    * When I’m on the order confirmation:
-      * I would like to be able to enter a shipping address, and faux payment information to place my order  
+  * As an registered and authorized user, I want to be able to create a shopping cart
+    * When I’m on the product detail page:
+      * I would like to be able to enter a quantity and add that/those item(s) to my shopping cart
 
-### Read Orders
+### Read Shopping Cart
 
-  * As a registered user, I want to be able to click on an order and see its details
-    * When I’m on the /orders/:id page:
-      * I would like to be able to view the content of the order
+  * As a registered user, I want to be able to click on the shopping cart icon in the navigation bar and see its details
+    * When I’m on the /cart page:
+      * I would like to be able to view the content of the shopping cart
 
-### Update Orders
+### Update Shopping Cart
 
-  * As a registered and authorized user, I want to be able to edit an order that belongs to me via a “edit-an-order” form
-    * When I’m on the orders/:id/edit page:
-      * I would like to be able to change the content of the order, as well as the shipping address.
+  * As a registered and authorized user, I want to be able to edit the items that belongs to my shopping cart
+    * When I’m on the /cart page:
+      * I would like to be able to change the quantity of the items in my shopping cart
 
 ### Delete Order
 
-  * As a registered and authorized user, I want to be able to delete an order that belongs to me using a button
-    * When I’m on the /orders/:id page:
-      * I should be able to see a button that allows me to delete the current order that I am on
+  * As a registered and authorized user, I want to be able to delete items from my shopping cart using a button
+    * When I’m on the /cart page:
+      * I should be able to see a button that allows me to delete the content(s) of my shopping cart
 
 ***
 

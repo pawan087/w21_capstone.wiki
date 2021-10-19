@@ -12,7 +12,7 @@ Schema of the PostgreSQL database
 ## [Frontend Routes](https://github.com/pawan087/w21_capstone/wiki/Frontend-Routes)
 All of the Frontend Routes that this website will have
 
-## [MVP Feature List](https://github.com/pawan087/instagramClone/wiki/MVP-List)
+## [MVP Feature List](https://github.com/pawan087/w21_capstone/wiki/MVP-List)
 List of features needed for the minimum viable product
 
 ## [User Stories and Acceptance Criteria](https://github.com/pawan087/instagramClone/wiki/User-Stories)

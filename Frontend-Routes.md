@@ -95,18 +95,18 @@ This page displays products specific to a video game console.
 
 ***
 
-## `/:consolePage`
-### Video Game Console Page
-
-This page displays products specific to a video game console.
-
-* `GET /:consolePage`
-
-***
-
 ## `/:accessoriesPage`
 ### Video Game Accessories Page
 
 This page displays accessories specific to a platform.
 
 * `GET /:accessoriesPage`
+
+***
+
+## `/guardiansPage`
+### Promotional Page #1
+
+This page displays products specific to the promotion.
+
+* `GET /:guardiansPage`

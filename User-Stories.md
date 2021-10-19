@@ -96,3 +96,15 @@
   * As a logged-out/unregistered user, I want to be able to see questions about products
     * I will not be able to ask a question about a product
     * I will not be able to edit or delete a question about a product
+
+***
+
+## Answering a Question about a Product
+
+  * As a registered and logged-in/authorized user, I want to be able to answer a question regarding a specific product.
+    * When I’m on the product page I want to be able to answer a question from a field at the bottom of each product's card.
+    * When I’m on the product’s page I want to be able to answer a question from a field in the questions section.
+    * On existing answers I want to be able to edit or delete my answers
+  * As a logged-out/unregistered user, I want to be able to see answers along with their corresponding questions relating to a specific product
+    * I will not be able to answer a question about a product
+    * I will not be able to edit or delete a answer pertaining to any question

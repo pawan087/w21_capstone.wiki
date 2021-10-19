@@ -8,3 +8,6 @@ Two-dimensional skeletal outlines of the website
 
 ## [Database Schema](https://github.com/pawan087/instagramClone/wiki/Database-Schema)
 Schema of the PostgreSQL Database
+
+## [Database Schema Image](https://github.com/pawan087/instagramClone/wiki/Database-Schema-Image)
+Schema Image of the PostgreSQL database

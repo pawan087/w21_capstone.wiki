@@ -36,6 +36,8 @@
       * I can log out of my account and be redirected to a page displaying recent popular games
       * So that I can easily log out to keep my information secure.
 		
+***
+
 ## Images
 
 ### Create Image
@@ -62,6 +64,8 @@
     * When I’m on the /images/:id page:
       * I should be able to see a button that allows me to delete the current image that I am on
 
+***
+
 ## Likes
 
   * As a logged in user, I want to be able to like an individual picture 
@@ -81,6 +85,8 @@
   * As a logged-out/unregistered user, I want to be able to view comments on images
     * I will not be able to comment on images
     * I will not be able to edit or delete comments
+
+***
 
 ## Following & Photo feed
 

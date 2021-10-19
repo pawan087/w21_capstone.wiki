@@ -22,3 +22,11 @@
 # PC Page
 ![](https://github.com/pawan087/w21_capstone/blob/main/frontend/wireframes/RAZOR%20%26%20PC%20Page.png)
 
+# New Releases Page
+![](https://github.com/pawan087/w21_capstone/blob/main/frontend/wireframes/New%20Releases%20Page.png)
+
+# Promo Page 1
+![](https://github.com/pawan087/w21_capstone/blob/main/frontend/wireframes/Guardians%20Promo%20Page.png)
+
+# Promo Page 2
+![](https://github.com/pawan087/w21_capstone/blob/main/frontend/wireframes/Pokemon%20Promo%20Page.png)

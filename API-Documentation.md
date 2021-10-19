@@ -7,11 +7,11 @@
   > `PUT "/api/user/:id"`
 ### _D_ eleting a User
   > `DELETE "api/user/:id"`
-
+***
 # Products
 ### _R_ eading all Products
   > `GET "/api/products"`
-
+***
 # Shopping Cart
 ### _C_ reating a new Shopping Cart
   > `POST "/api/cart"`
@@ -21,7 +21,7 @@
   > `PUT "/api/cart/:id"`
 ### _D_ eleting a Shopping Cart
   > `DELETE "/api/cart/:id"`
-
+***
 # Orders
 ### _C_ reating a new Order
   > `POST "/api/order"`
@@ -31,7 +31,7 @@
   > `PUT "/api/order/:id"`
 ### _D_ eleting an Order
   > `DELETE "/api/order/:id"`
-
+***
 # Reviews
 ### _C_ reating a new Review
   > `POST "/api/review"`
@@ -41,7 +41,7 @@
   > `PUT "/api/reviews/:id"`
 ### _D_ eleting a Review
   > `DELETE "api/reviews/:id"`
-
+***
 # ReviewLikes
 ### _C_ reating a new Like for a Review
   > `POST "/api/reviewlikes"`
@@ -49,7 +49,7 @@
   > `GET "/api/reviewlikes"`
 ### _D_ eleting a like on a Review
   > `DELETE "api/reviewlikes/:id"`
-
+***
 # Questions
 ### _C_ reating a new Question for a Product
   > `POST "/api/question"`
@@ -59,7 +59,7 @@
   > `PUT "/api/questions/:id"`
 ### _D_ eleting a Question
   > `DELETE "api/questions/:id"`
-
+***
 # Answers
 ### _C_ reating a new Answer for a Question
   > `POST "/api/answer"`
@@ -69,7 +69,7 @@
   > `PUT "/api/answers/:id"`
 ### _D_ eleting an Answer
   > `DELETE "api/answers/:id"`
-
+***
 # AnswerLikes
 ### _C_ reating a new Like for a Answer
   > `POST "/api/answerlikes"`

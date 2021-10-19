@@ -15,5 +15,8 @@ All of the Frontend Routes that this website will have
 ## [MVP Feature List](https://github.com/pawan087/instagramClone/wiki/MVP-List)
 List of features needed for the minimum viable product
 
+## [User Stories and Acceptance Criteria](https://github.com/pawan087/instagramClone/wiki/User-Stories)
+List of user stories for each feature and their respective acceptance criteria
+
 ## [Wire Frames](https://github.com/pawan087/w21_capstone/wiki/Wire-Frames)
 Two-dimensional skeletal outlines of the website

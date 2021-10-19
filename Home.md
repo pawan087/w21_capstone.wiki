@@ -6,5 +6,5 @@ gameStopClone, a [GameStop](https://www.gamestop.com/) clone, is a website that 
 ## [Wire Frames](https://github.com/pawan087/w21_capstone/wiki/Wire-Frames)
 Two-dimensional skeletal outlines of the website
 
-## [Database Schema](https://github.com/pawan087/instagramClone/wiki/Database-Schema-Image)
+## [Database Schema](https://github.com/pawan087/w21_capstone/wiki/Database-Schema)
 Schema of the PostgreSQL database

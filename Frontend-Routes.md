@@ -56,3 +56,17 @@ This page displays a product's information.
 This page displays products.
 
 * `GET /:productPage`
+
+***
+
+## `/:cartPage`
+### User's Shopping Cart Page
+
+This page displays a user's shopping cart.
+
+* `GET /:cartPage`
+
+This page displays a form to edit a user's shopping cart.
+
+* `POST /:cartPage`
+* `PUT /:cartPage`

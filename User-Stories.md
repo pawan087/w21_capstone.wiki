@@ -60,6 +60,34 @@
 
 ***
 
+## Orders
+
+### Create an Order 
+
+  * As an registered and authorized user, I want to be able to create an order via my shopping cart.
+    * When I’m on the order confirmation:
+      * I would like to be able to enter a shipping address, and faux payment information to place my order  
+
+### Read Orders
+
+  * As a registered user, I want to be able to click on an order and see its details
+    * When I’m on the /orders/:id page:
+      * I would like to be able to view the content of the order
+
+### Update Orders
+
+  * As a registered and authorized user, I want to be able to edit an order that belongs to me via a “edit-an-order” form
+    * When I’m on the orders/:id/edit page:
+      * I would like to be able to change the content of the order, as well as the shipping address.
+
+### Delete Order
+
+  * As a registered and authorized user, I want to be able to delete an order that belongs to me using a button
+    * When I’m on the /orders/:id page:
+      * I should be able to see a button that allows me to delete the current order that I am on
+
+***
+
 ## Reviewing a Product
 
   * As a registered and logged-in/authorized user, I want to be able to write a review for a product.

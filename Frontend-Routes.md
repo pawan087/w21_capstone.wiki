@@ -76,7 +76,7 @@ This page displays a form to edit a user's shopping cart.
 ## `/:orderConfirmation`
 ### Order Confirmation Page
 
-This page displays information confirming a user's order.
+This page displays information to confirm a user's order.
 
 * `GET /:orderConfirmation`
 

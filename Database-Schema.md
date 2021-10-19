@@ -1,1 +1,1 @@
-![Database Schema](https://imgur.com/a/lQ4Dal6)
+![Database Schema](https://github.com/pawan087/w21_capstone/blob/main/backend/schema/dbSchema.PNG)

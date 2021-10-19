@@ -32,3 +32,10 @@ This page displays a form to edit a user's information
 
 * `POST /:userProfile`
 * `PUT /:userProfile`
+
+## `/:productPage`
+### Product's info page
+
+This page displays a product's information.
+
+* `GET /:productPage`

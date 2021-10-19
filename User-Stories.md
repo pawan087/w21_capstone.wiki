@@ -108,3 +108,16 @@
   * As a logged-out/unregistered user, I want to be able to see answers along with their corresponding questions relating to a specific product
     * I will not be able to answer a question about a product
     * I will not be able to edit or delete a answer pertaining to any question
+
+***
+
+## Answer Likes
+
+  * As a logged in user, I want to be able to like or dislike an individual answer to specified question 
+  * As a logged in user, I want to be able to view an answer's associated like/dislike count
+    * I want to be able to view a particular answers' like/dislike count on the corresponding product page
+  * As a logged in user I want to be able to remove a like if I’ve already liked the answer beforehand
+    * I want the ability to add/remove a like or dislike for an answer on the corresponding product's page
+  * As a logged in user I want to be able to remove a dislike if I’ve already disliked the answer beforehand
+    * I want the ability to add/remove a like or dislike for an answer on the corresponding product's page
+  * As a logged in user, upon clicking or un-clicking of a like or dislike icon, I want to see some indication of whether I added or removed a like or dislike for an already liked or disliked answer by myself

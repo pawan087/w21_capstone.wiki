@@ -4,7 +4,9 @@
 This page displays the main page (storefront) regardless if a user is authenticated or not
 
 * `GET /`
+
 ***
+
 ## `/sign-up`
 ### Sign-up Page
  
@@ -12,7 +14,9 @@ This page displays a Sign-up form
  
 * `GET /sign-up`
 * `POST /sign-up`
+
 ***
+
 ## `/login`
 ### Log-in Page
  
@@ -20,7 +24,9 @@ This page displays a Log-in form
  
 * `GET /login`
 * `POST /login`
+
 ***
+
 ## `/:userProfile`
 ### User's Info Page
 
@@ -32,7 +38,9 @@ This page displays a form to edit a user's information
 
 * `POST /:userProfile`
 * `PUT /:userProfile`
+
 ***
+
 ## `/:productPage`
 ### Product's info page
 

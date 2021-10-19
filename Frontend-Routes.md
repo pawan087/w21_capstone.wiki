@@ -6,7 +6,7 @@ This page displays the main page (storefront) regardless if a user is authentica
 * `GET /`
 
 ## `/sign-up`
-### Sign-up page
+### Sign-up Page
  
 This page displays a Sign-up form
  
@@ -14,6 +14,7 @@ This page displays a Sign-up form
 * `POST /sign-up`
 
 ## `/:userProfile`
+### User's Info Page
 
 Browsing through a user's information.
 

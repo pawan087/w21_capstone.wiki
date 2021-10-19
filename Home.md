@@ -9,7 +9,7 @@ API routes that return JSON from the backend server utilized by the frontend rou
 ## [Database Schema](https://github.com/pawan087/w21_capstone/wiki/Database-Schema)
 Schema of the PostgreSQL database
 
-## [Frontend Routes](https://github.com/pawan087/instagramClone/wiki/Frontend-Routes)
+## [Frontend Routes](https://github.com/pawan087/w21_capstone/wiki/Frontend-Routes)
 All of the Frontend Routes that this website will have
 
 ## [Wire Frames](https://github.com/pawan087/w21_capstone/wiki/Wire-Frames)

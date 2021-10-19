@@ -110,3 +110,12 @@ This page displays accessories specific to a platform.
 This page displays products specific to the promotion.
 
 * `GET /:guardiansPage`
+
+***
+
+## `/pokemonPage`
+### Promotional Page #2
+
+This page displays products specific to the promotion.
+
+* `GET /:pokemonPage`

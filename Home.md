@@ -18,5 +18,8 @@ List of features needed for the minimum viable product
 ## [User Stories and Acceptance Criteria](https://github.com/pawan087/w21_capstone/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
 
+## [Required User Stories](https://github.com/pawan087/w21_capstone/wiki/User-Stories)
+List of user stories required by App Academy
+
 ## [Wire Frames](https://github.com/pawan087/w21_capstone/wiki/Wire-Frames)
 Two-dimensional skeletal outlines of the website

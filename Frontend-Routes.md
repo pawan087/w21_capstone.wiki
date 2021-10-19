@@ -47,3 +47,12 @@ This page displays a form to edit a user's information
 This page displays a product's information.
 
 * `GET /:productPage`
+
+***
+
+## `/:productsPage`
+### All products page
+
+This page displays products.
+
+* `GET /:productPage`

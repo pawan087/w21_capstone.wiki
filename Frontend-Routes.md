@@ -13,6 +13,14 @@ This page displays a Sign-up form
 * `GET /sign-up`
 * `POST /sign-up`
 
+## `/login`
+### Log-in Page
+ 
+This page displays a Log-in form
+ 
+* `GET /sign-up`
+* `POST /sign-up`
+
 ## `/:userProfile`
 ### User's Info Page
 

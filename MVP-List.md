@@ -50,5 +50,5 @@
 # 8. Answer Likes
 
        * Logged in users can like or dislike an answer
-       * Amount of likes is globally viewed
+       * Amount of likes/dislikes is globally viewed
        * Likes/Dislikes will be persistent in the database

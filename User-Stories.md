@@ -65,7 +65,7 @@
 ## Reviewing a Product
 
   * As a registered and logged-in/authorized user, I want to be able to write a review for a product.
-    * When I’m on the product page I want to be able to comment from a field at the bottom of each product's card.
+    * When I’m on the product page I want to be able to write a review from a field at the bottom of each product's card.
     * When I’m on the product’s page I want to be able to write a review from a field in the reviews section.
     * On existing reviews I want to be able to edit or delete my reviews
   * As a logged-out/unregistered user, I want to be able to see reviews on products
@@ -85,3 +85,14 @@
     * I want the ability to add/remove a like or dislike for a review on the corresponding product's page
   * As a logged in user, upon clicking or un-clicking of a like or dislike icon, I want to see some indication of whether I added or removed a like or dislike for an already liked or disliked review by myself
 
+***
+
+## Asking a Question about a Product
+
+  * As a registered and logged-in/authorized user, I want to be able to post/ask a question regarding a specific product.
+    * When I’m on the product page I want to be able to ask a question from a field at the bottom of each product's card.
+    * When I’m on the product’s page I want to be able to ask a question from a field in the questions section.
+    * On existing questions I want to be able to edit or delete my questions
+  * As a logged-out/unregistered user, I want to be able to see questions about products
+    * I will not be able to ask a question about a product
+    * I will not be able to edit or delete a question about a product

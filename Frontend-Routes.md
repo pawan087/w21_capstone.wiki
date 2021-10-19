@@ -84,3 +84,29 @@ This page displays a form to finalize the user's order.
 
 * `POST /:orderConfirmation`
 
+***
+
+## `/:consolePage`
+### Video Game Console Page
+
+This page displays products specific to a video game console.
+
+* `GET /:consolePage`
+
+***
+
+## `/:consolePage`
+### Video Game Console Page
+
+This page displays products specific to a video game console.
+
+* `GET /:consolePage`
+
+***
+
+## `/:accessoriesPage`
+### Video Game Accessories Page
+
+This page displays accessories specific to a platform.
+
+* `GET /:accessoriesPage`

@@ -105,7 +105,7 @@
     * On existing answers I want to be able to edit or delete my answers
   * As a logged-out/unregistered user, I want to be able to see answers along with their corresponding questions relating to a specific product
     * I will not be able to answer a question about a product
-    * I will not be able to edit or delete a answer pertaining to any question
+    * I will not be able to edit or delete an answer pertaining to any question
 
 ***
 

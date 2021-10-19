@@ -18,8 +18,8 @@ This page displays a Sign-up form
  
 This page displays a Log-in form
  
-* `GET /sign-up`
-* `POST /sign-up`
+* `GET /login`
+* `POST /login`
 
 ## `/:userProfile`
 ### User's Info Page

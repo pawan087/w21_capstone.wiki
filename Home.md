@@ -12,5 +12,8 @@ Schema of the PostgreSQL database
 ## [Frontend Routes](https://github.com/pawan087/w21_capstone/wiki/Frontend-Routes)
 All of the Frontend Routes that this website will have
 
+## [MVP Feature List](https://github.com/pawan087/instagramClone/wiki/MVP-List)
+List of features needed for the minimum viable product
+
 ## [Wire Frames](https://github.com/pawan087/w21_capstone/wiki/Wire-Frames)
 Two-dimensional skeletal outlines of the website

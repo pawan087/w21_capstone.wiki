@@ -6,7 +6,7 @@ gameStopClone, a [GameStop](https://www.gamestop.com/) clone, is a website that 
 ## [API Documentation](https://github.com/pawan087/w21_capstone/wiki/API-Documentation)
 API routes that return JSON from the backend server utilized by the frontend routes for accessing the database
 
-## [Database Schema](https://github.com/pawan087/w21_capstone/wiki/Database-Schema)
+## [Database Schema](https://github.com/pawan087/w21_capstone/blob/main/backend/schema/dbSchema.PNG)
 Schema of the PostgreSQL database
 
 ## [Frontend Routes](https://github.com/pawan087/w21_capstone/wiki/Frontend-Routes)

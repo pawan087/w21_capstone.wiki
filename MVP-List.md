@@ -46,3 +46,9 @@
        * Logged in users can edit or delete their own answers
        * All users can view all answers left on all questions
        * All users can see how many likes or dislikes an answer has
+
+# 8. Answer Likes
+
+       * Logged in users can like or dislike an answer
+       * Amount of likes is globally viewed
+       * Likes/Dislikes will be persistent in the database

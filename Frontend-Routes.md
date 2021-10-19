@@ -70,3 +70,17 @@ This page displays a form to edit a user's shopping cart.
 
 * `POST /:cartPage`
 * `PUT /:cartPage`
+
+***
+
+## `/:orderConfirmation`
+### Order Confirmation Page
+
+This page displays information confirming a user's order.
+
+* `GET /:orderConfirmation`
+
+This page displays a form to finalize the user's order.
+
+* `POST /:orderConfirmation`
+

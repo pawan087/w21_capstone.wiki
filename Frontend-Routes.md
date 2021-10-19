@@ -8,8 +8,7 @@ This page displays the main page (storefront) regardless if a user is authentica
 ## `/sign-up`
 ### Sign-up page
  
-This page displays a Signup form
+This page displays a Sign-up form
  
 * `GET /sign-up`
- 
 * `POST /sign-up`

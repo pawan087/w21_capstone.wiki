@@ -12,3 +12,14 @@ This page displays a Sign-up form
  
 * `GET /sign-up`
 * `POST /sign-up`
+
+## `/:userProfile`
+
+Browsing through a user's information.
+
+* `GET /:userProfile`
+
+Editing a user's information
+
+* `POST /:userProfile`
+* `PUT /:userProfile`

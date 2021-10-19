@@ -16,11 +16,11 @@ This page displays a Sign-up form
 ## `/:userProfile`
 ### User's Info Page
 
-Browsing through a user's information.
+This page displays a user's information.
 
 * `GET /:userProfile`
 
-Editing a user's information
+This page displays a form to edit a user's information
 
 * `POST /:userProfile`
 * `PUT /:userProfile`

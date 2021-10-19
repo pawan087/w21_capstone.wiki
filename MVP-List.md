@@ -39,3 +39,10 @@
        * Logged in users can ask a question about their product of choice
        * Logged in users can edit or delete their own question
        * All users can view all questions for all products
+
+# 7. Answering a Question about a Product 
+
+       * Logged in users can leave an answer for their question of choice
+       * Logged in users can edit or delete their own answers
+       * All users can view all answers left on all questions
+       * All users can see how many likes or dislikes an answer has

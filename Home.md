@@ -4,7 +4,7 @@ This example will be based off of [GameStop](https://www.gamestop.com/).
 gameStopClone, a [GameStop](https://www.gamestop.com/) clone, is a website that allows customers to shop for their favorite electronics, including video games, consoles, and more!
 
 ## [Wire Frames](https://github.com/pawan087/w21_capstone/wiki/Wire-Frames)
-Two-dimensional skeletal outline of the website
+Two-dimensional skeletal outlines of the website
 
 ## [Database Schema](https://github.com/pawan087/instagramClone/wiki/Database-Schema)
 Schema of the PostgreSQL Database

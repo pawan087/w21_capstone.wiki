@@ -15,9 +15,6 @@ All of the Frontend Routes that this website will have
 ## [MVP Feature List](https://github.com/pawan087/w21_capstone/wiki/MVP-List)
 List of features needed for the minimum viable product
 
-## [Required User Stories](https://github.com/pawan087/w21_capstone/wiki/Required-User-Stories)
-List of user stories required by App Academy
-
 ## [User Stories and Acceptance Criteria](https://github.com/pawan087/w21_capstone/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
 

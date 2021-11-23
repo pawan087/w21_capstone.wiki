@@ -20,5 +20,3 @@
 
 # Order Confirmation Page
 ![](https://github.com/pawan087/w21_capstone/blob/main/frontend/wireframes/Payment%20%26%20Order%20Confirmation%20Page.png)
-
-***

@@ -52,7 +52,7 @@
     * When I’m on the /cart page:
       * I would like to be able to change the quantity of the items in my shopping cart
 
-### Delete Order
+### Delete Shopping Cart
 
   * As a registered and authorized user, I want to be able to delete items from my shopping cart using a button
     * When I’m on the /cart page:

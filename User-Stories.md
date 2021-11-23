@@ -97,5 +97,3 @@
   * As a logged in user I want to be able to remove a dislike if I’ve already disliked the review beforehand
     * I want the ability to add/remove a like or dislike for a review on the corresponding product's page
   * As a logged in user, upon clicking or un-clicking of a like or dislike icon, I want to see some indication of whether I added or removed a like or dislike for an already liked or disliked review by myself
-
-***

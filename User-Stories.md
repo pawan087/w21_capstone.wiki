@@ -71,20 +71,8 @@
 ### Read Orders
 
   * As a registered user, I want to be able to click on an order and see its details
-    * When I’m on the /orders/:id page:
+    * When I’m on the /orders page:
       * I would like to be able to view the content of the order
-
-### Update Orders
-
-  * As a registered and authorized user, I want to be able to edit an order that belongs to me via a “edit-an-order” form
-    * When I’m on the orders/:id/edit page:
-      * I would like to be able to change the content of the order, as well as the shipping address.
-
-### Delete Order
-
-  * As a registered and authorized user, I want to be able to delete an order that belongs to me using a button
-    * When I’m on the /orders/:id page:
-      * I should be able to see a button that allows me to delete the current order that I am on
 
 ***
 
@@ -92,7 +80,6 @@
 
   * As a registered and logged-in/authorized user, I want to be able to write a review for a product.
     * When I’m on the product page I want to be able to write a review from a field at the bottom of each product's card.
-    * When I’m on the product’s page I want to be able to write a review from a field in the reviews section.
     * On existing reviews I want to be able to edit or delete my reviews
   * As a logged-out/unregistered user, I want to be able to see reviews on products
     * I will not be able to write a review for a product
@@ -103,7 +90,7 @@
 ## Review Likes
 
   * As a logged in user, I want to be able to like or dislike an individual review 
-  * As a logged in user, I want to be able to view a review's associated like/dislike count
+  * As a logged in or logged out user, I want to be able to view a review's associated like/dislike count
     * I want to be able to view a particular reviews' like/dislike count on the corresponding product page
   * As a logged in user I want to be able to remove a like if I’ve already liked the review beforehand
     * I want the ability to add/remove a like or dislike for a review on the corresponding product's page
@@ -112,38 +99,3 @@
   * As a logged in user, upon clicking or un-clicking of a like or dislike icon, I want to see some indication of whether I added or removed a like or dislike for an already liked or disliked review by myself
 
 ***
-
-## Asking a Question about a Product
-
-  * As a registered and logged-in/authorized user, I want to be able to post/ask a question regarding a specific product.
-    * When I’m on the product page I want to be able to ask a question from a field at the bottom of each product's card.
-    * When I’m on the product’s page I want to be able to ask a question from a field in the questions section.
-    * On existing questions I want to be able to edit or delete my questions
-  * As a logged-out/unregistered user, I want to be able to see questions about products
-    * I will not be able to ask a question about a product
-    * I will not be able to edit or delete a question about a product
-
-***
-
-## Answering a Question about a Product
-
-  * As a registered and logged-in/authorized user, I want to be able to answer a question regarding a specific product.
-    * When I’m on the product page I want to be able to answer a question from a field at the bottom of each product's card.
-    * When I’m on the product’s page I want to be able to answer a question from a field in the questions section.
-    * On existing answers I want to be able to edit or delete my answers
-  * As a logged-out/unregistered user, I want to be able to see answers along with their corresponding questions relating to a specific product
-    * I will not be able to answer a question about a product
-    * I will not be able to edit or delete an answer pertaining to any question
-
-***
-
-## Answer Likes
-
-  * As a logged in user, I want to be able to like or dislike an individual answer to specified question 
-  * As a logged in user, I want to be able to view an answer's associated like/dislike count
-    * I want to be able to view a particular answers' like/dislike count on the corresponding product page
-  * As a logged in user I want to be able to remove a like if I’ve already liked the answer beforehand
-    * I want the ability to add/remove a like or dislike for an answer on the corresponding product's page
-  * As a logged in user I want to be able to remove a dislike if I’ve already disliked the answer beforehand
-    * I want the ability to add/remove a like or dislike for an answer on the corresponding product's page
-  * As a logged in user, upon clicking or un-clicking of a like or dislike icon, I want to see some indication of whether I added or removed a like or dislike for an already liked or disliked answer by myself

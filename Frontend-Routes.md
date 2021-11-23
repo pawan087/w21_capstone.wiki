@@ -7,13 +7,13 @@ This page displays the main page (storefront) regardless if a user is authentica
 
 ***
 
-## `/sign-up`
+## `/signup`
 ### Sign-up Page
  
 This page displays a Sign-up form
  
-* `GET /sign-up`
-* `POST /sign-up`
+* `GET /signup`
+* `POST /signup`
 
 ***
 
@@ -27,17 +27,17 @@ This page displays a Log-in form
 
 ***
 
-## `/:userProfile`
+## `/:userDashboard`
 ### User's Info Page
 
 This page displays a user's information.
 
-* `GET /:userProfile`
+* `GET /account`
 
 This page displays a form to edit a user's information
 
-* `POST /:userProfile`
-* `PUT /:userProfile`
+* `POST /account/:num`
+* `PUT /account/:num`
 
 ***
 
@@ -46,7 +46,7 @@ This page displays a form to edit a user's information
 
 This page displays a product's information.
 
-* `GET /:productPage`
+* `GET /products/:id`
 
 ***
 
@@ -55,21 +55,21 @@ This page displays a product's information.
 
 This page displays products.
 
-* `GET /:productPage`
+* `GET /p/:category/:subcategory/:price/:rating`
 
 ***
 
-## `/:cartPage`
+## `/:shoppingCartPage`
 ### User's Shopping Cart Page
 
 This page displays a user's shopping cart.
 
-* `GET /:cartPage`
+* `GET /cart`
 
 This page displays a form to edit a user's shopping cart.
 
-* `POST /:cartPage`
-* `PUT /:cartPage`
+* `POST /cart`
+* `PUT /cart`
 
 ***
 
@@ -78,44 +78,28 @@ This page displays a form to edit a user's shopping cart.
 
 This page displays information to confirm a user's order.
 
-* `GET /:orderConfirmation`
+* `GET /confirm`
 
 This page displays a form to finalize the user's order.
 
-* `POST /:orderConfirmation`
+* `POST /confirm`
 
 ***
 
-## `/:consolePage`
-### Video Game Console Page
+## `/:postOrderConfirmation`
+### Order Confirmation Page
 
-This page displays products specific to a video game console.
+This page displays information about a user's recently placed order.
 
-* `GET /:consolePage`
-
-***
-
-## `/:accessoriesPage`
-### Video Game Accessories Page
-
-This page displays accessories specific to a platform.
-
-* `GET /:accessoriesPage`
+* `GET /ordered`
 
 ***
 
-## `/guardiansPage`
-### Promotional Page #1
+## `/:orderHistoryPage`
+### Order History Page
 
-This page displays products specific to the promotion.
+This page displays information about a user's order history.
 
-* `GET /:guardiansPage`
+* `GET /orders`
 
 ***
-
-## `/pokemonPage`
-### Promotional Page #2
-
-This page displays products specific to the promotion.
-
-* `GET /:pokemonPage`

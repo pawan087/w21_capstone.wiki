@@ -17,13 +17,13 @@ This page displays a Sign-up form
 
 ***
 
-## `/login`
-### Log-in Page
+## `/signin`
+### Sign-in Page
  
-This page displays a Log-in form
+This page displays a Sign-in form
  
-* `GET /login`
-* `POST /login`
+* `GET /signin`
+* `POST /signin`
 
 ***
 
